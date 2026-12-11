@@ -1,35 +1,32 @@
-## Project Title: Compliance-Driven Incident Response Training
-## Developed by: Alejandro Cortez | Syntengro Vision
+# Compliance-Driven Incident Response Training
 
-## Project Overview
-A high-fidelity, interactive training module designed for Employer to meet CMMC and federal compliance standards. This project showcases the integration of AI-driven voice synthesis, forensic-based role play, and technical instructional design for a professional "Systems Administrator" audience.
+![Azure AI Speech](https://img.shields.io/badge/Azure%20AI%20Speech-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![SSML](https://img.shields.io/badge/SSML-555555?style=flat-square) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white) ![Clipchamp](https://img.shields.io/badge/Clipchamp-5C2D91?style=flat-square) ![NIST IR Lifecycle](https://img.shields.io/badge/NIST%20IR%20Lifecycle-2E3440?style=flat-square)
 
+An interactive incident response training module built for a **CMMC-regulated organization**, aimed at systems administrators. It combines AI voice synthesis, forensic role-play and technical instructional design so the training meets federal compliance standards.
 
-## The Stack
-Content: Microsoft PowerPoint (Desktop) for high-resolution 1080p video exports.
+## Stack
 
-Voice Synthesis: Azure AI Speech Studio (Neural TTS) utilizing SSML for phonetic accuracy.
+| Area | Tools |
+|---|---|
+| **Content** | Microsoft PowerPoint (desktop), exported as 1080p video |
+| **Voice** | Azure AI Speech (neural TTS) with SSML for phonetic accuracy |
+| **Video** | Microsoft Clipchamp for picture-in-picture instructor overlays and final assembly |
+| **Interactive labs** | AI role-play with logic-based grading of forensic data points |
+| **Compliance** | CMMC alignment and the NIST incident response life cycle |
 
-Video Production: Microsoft Clipchamp for picture-in-picture instructor overlays and final assembly.
+## Core features
 
-Interactive Labs: AI Role Play Beta (Logic-based grading for forensic data points).
+- **Forensic reporting logic:** learners are graded on reporting exact timestamps and file sizes, the way a real SOC intake works
+- **Dynamic personas:** AI characters (Alice, Sarah and David) act as technical gatekeepers and only pass a learner who gives specific technical inputs
+- **Phonetic professionalism:** SSML makes sure acronyms such as *C-U-I* and *B-E-C* are pronounced correctly
 
-Compliance: CMMC Alignment / NIST Incident Response Life Cycle.
+## Course workflow
 
+1. **Architecture:** a six-section flow from introduction to wrap-up
+2. **Audit &amp; refactor:** text-heavy legacy slides replaced with technical infographics
+3. **Data sync:** video scripts aligned with lab logic for full consistency
+4. **Deployment:** packaged for Udemy Business and internal corporate training platforms
 
-## Core Features
-Forensic Reporting Logic: Learners are graded on their ability to identify and report exact timestamps and file sizes—mimicking real-world Security Operations Center (SOC) intake.
+---
 
-Dynamic Personas: AI characters (Alice, Sarah, David) act as technical gatekeepers, requiring specific technical inputs to grant a passing grade.
-
-Phonetic Professionalism: Detailed use of Speech Synthesis Markup Language (SSML) to ensure industry-specific acronyms like C-U-I and B-E-C are pronounced correctly.
-
-
-## Project Workflow
-Architecture: Defined 6-section course flow from Introduction to Course Wrap-Up.
-
-Audit & Refactor: Sanitized legacy slides to remove "walls of text," replacing them with technical infographics.
-
-Data Sync: Aligned video scripts with AI lab logic to ensure 100% data consistency.
-
-Deployment: Targeted for Udemy Business and internal corporate training environments.
+<sub>Built by <b>Alejandro (Alex) Cortez</b> · Founder &amp; Chief Solutions Architect, <a href="https://syntengrovision.com">Syntengro Vision</a> · San Diego, CA</sub>
